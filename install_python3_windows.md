@@ -16,13 +16,20 @@
 
 第一步: 先勾選下方 "Add Python 3.6 to PATH", 然後選取 "Customize installation" 進入第二步.
 
-[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/run-1.png]]
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-1.png||step 1]]
 
 第二步: 畫面上預設全部勾選. 不用修改, 維持原狀. 選擇下一步 (Next) 進入第三步.
 
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-2.png||step 2]]
+
 第三步: 如果要讓該電腦上所有使用者都可以使用, 就勾選 "Install for all users", 建議下方安裝目錄 (Customize install location) 改為 C:\Python36. 然後點選 Install 到下一步.
+
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-3.png||step 3]]
 
 第四步: 系統會問你是否確定要安裝,　選擇 "是", 然後就會進行安裝.
 
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-4.png||step 4]]
+
 第五步: 接下來就安裝好了, 點選 Close 結束.
 
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-5.png||step 5]]
