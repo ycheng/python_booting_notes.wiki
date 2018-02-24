@@ -33,3 +33,13 @@
 第五步: 接下來就安裝好了, 點選 Close 結束.
 
 [[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/step-5.png||step 5]]
+
+## 確認安裝, 把 python 當計算機
+
+先執行 Python IDLE (Python Integrated Development and Learning Environment)
+
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/run-1.png||run 1]]
+
+然後輸入 "(3 + 4) * 5", 然後按下輸入鍵. 這時候 python 會計算後輸出 "35". 這樣您就可以確認 python 已經安裝完成, 並且可以開始您的 python 探索之旅了 ! Nice !!~
+
+[[https://github.com/ycheng/python_booting_notes/blob/master/imgs_install_py36_windows/run-2.png||run 2]]
